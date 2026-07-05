@@ -1,0 +1,1349 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d17" for="edge" attr.name="geometry" attr.type="string"/>
+<key id="d16" for="edge" attr.name="length" attr.type="string"/>
+<key id="d15" for="edge" attr.name="reversed" attr.type="string"/>
+<key id="d14" for="edge" attr.name="oneway" attr.type="string"/>
+<key id="d13" for="edge" attr.name="width" attr.type="string"/>
+<key id="d12" for="edge" attr.name="maxspeed" attr.type="string"/>
+<key id="d11" for="edge" attr.name="highway" attr.type="string"/>
+<key id="d10" for="edge" attr.name="name" attr.type="string"/>
+<key id="d9" for="edge" attr.name="lanes" attr.type="string"/>
+<key id="d8" for="edge" attr.name="osmid" attr.type="string"/>
+<key id="d7" for="node" attr.name="highway" attr.type="string"/>
+<key id="d6" for="node" attr.name="street_count" attr.type="string"/>
+<key id="d5" for="node" attr.name="x" attr.type="string"/>
+<key id="d4" for="node" attr.name="y" attr.type="string"/>
+<key id="d3" for="graph" attr.name="simplified" attr.type="string"/>
+<key id="d2" for="graph" attr.name="crs" attr.type="string"/>
+<key id="d1" for="graph" attr.name="created_with" attr.type="string"/>
+<key id="d0" for="graph" attr.name="created_date" attr.type="string"/>
+<graph edgedefault="directed"><data key="d0">2026-06-29 06:56:54</data>
+<data key="d1">OSMnx 1.8.1</data>
+<data key="d2">epsg:4326</data>
+<data key="d3">True</data>
+<node id="61339916">
+  <data key="d4">42.3611165</data>
+  <data key="d5">-71.0555242</data>
+  <data key="d6">3</data>
+</node>
+<node id="61339951">
+  <data key="d4">42.3627357</data>
+  <data key="d5">-71.0608897</data>
+  <data key="d7">traffic_signals</data>
+  <data key="d6">3</data>
+</node>
+<node id="61339977">
+  <data key="d4">42.36247</data>
+  <data key="d5">-71.061744</data>
+  <data key="d6">3</data>
+</node>
+<node id="61340487">
+  <data key="d4">42.3588328</data>
+  <data key="d5">-71.0578304</data>
+  <data key="d7">traffic_signals</data>
+  <data key="d6">3</data>
+</node>
+<node id="61340497">
+  <data key="d4">42.357663</data>
+  <data key="d5">-71.058094</data>
+  <data key="d6">3</data>
+</node>
+<node id="61340636">
+  <data key="d4">42.358275</data>
+  <data key="d5">-71.0614958</data>
+  <data key="d6">3</data>
+</node>
+<node id="61350688">
+  <data key="d4">42.3576505</data>
+  <data key="d5">-71.0552902</data>
+  <data key="d6">3</data>
+</node>
+<node id="61352245">
+  <data key="d4">42.3621836</data>
+  <data key="d5">-71.0622571</data>
+  <data key="d7">traffic_signals</data>
+  <data key="d6">3</data>
+</node>
+<node id="61352448">
+  <data key="d4">42.3618291</data>
+  <data key="d5">-71.0578872</data>
+  <data key="d6">3</data>
+</node>
+<node id="61352474">
+  <data key="d4">42.361535</data>
+  <data key="d5">-71.0575896</data>
+  <data key="d6">3</data>
+</node>
+<node id="61352485">
+  <data key="d4">42.3624534</data>
+  <data key="d5">-71.0584391</data>
+  <data key="d6">5</data>
+</node>
+<node id="61354584">
+  <data key="d4">42.3574198</data>
+  <data key="d5">-71.0583373</data>
+  <data key="d6">3</data>
+</node>
+<node id="61354588">
+  <data key="d4">42.3577955</data>
+  <data key="d5">-71.0597269</data>
+  <data key="d6">3</data>
+</node>
+<node id="61354590">
+  <data key="d4">42.3579952</data>
+  <data key="d5">-71.0604465</data>
+  <data key="d6">4</data>
+</node>
+<node id="61354591">
+  <data key="d4">42.357697</data>
+  <data key="d5">-71.05936</data>
+  <data key="d6">3</data>
+</node>
+<node id="61355410">
+  <data key="d4">42.3621182</data>
+  <data key="d5">-71.0601173</data>
+  <data key="d6">2</data>
+</node>
+<node id="61361176">
+  <data key="d4">42.3608688</data>
+  <data key="d5">-71.061328</data>
+  <data key="d6">4</data>
+</node>
+<node id="61363376">
+  <data key="d4">42.3616868</data>
+  <data key="d5">-71.0573218</data>
+  <data key="d6">3</data>
+</node>
+<node id="61365039">
+  <data key="d4">42.35758</data>
+  <data key="d5">-71.057332</data>
+  <data key="d7">traffic_signals</data>
+  <data key="d6">4</data>
+</node>
+<node id="61367838">
+  <data key="d4">42.357772</data>
+  <data key="d5">-71.061485</data>
+  <data key="d6">1</data>
+</node>
+<node id="61367840">
+  <data key="d4">42.3582214</data>
+  <data key="d5">-71.0612733</data>
+  <data key="d6">3</data>
+</node>
+<node id="61376981">
+  <data key="d4">42.3588803</data>
+  <data key="d5">-71.0568043</data>
+  <data key="d6">6</data>
+</node>
+<node id="61410462">
+  <data key="d4">42.3627758</data>
+  <data key="d5">-71.0575088</data>
+  <data key="d6">4</data>
+</node>
+<node id="61422230">
+  <data key="d4">42.3575841</data>
+  <data key="d5">-71.0564128</data>
+  <data key="d7">traffic_signals</data>
+  <data key="d6">5</data>
+</node>
+<node id="61425203">
+  <data key="d4">42.357802</data>
+  <data key="d5">-71.0553606</data>
+  <data key="d6">4</data>
+</node>
+<node id="61425213">
+  <data key="d4">42.3582761</data>
+  <data key="d5">-71.055579</data>
+  <data key="d6">3</data>
+</node>
+<node id="61425231">
+  <data key="d4">42.3579826</data>
+  <data key="d5">-71.0554434</data>
+  <data key="d6">3</data>
+</node>
+<node id="61430123">
+  <data key="d4">42.3612416</data>
+  <data key="d5">-71.0609552</data>
+  <data key="d6">3</data>
+</node>
+<node id="61436523">
+  <data key="d4">42.3621539</data>
+  <data key="d5">-71.0565019</data>
+  <data key="d6">4</data>
+</node>
+<node id="61436554">
+  <data key="d4">42.3620172</data>
+  <data key="d5">-71.0567402</data>
+  <data key="d6">3</data>
+</node>
+<node id="61436571">
+  <data key="d4">42.362545</data>
+  <data key="d5">-71.0558143</data>
+  <data key="d6">4</data>
+</node>
+<node id="61463265">
+  <data key="d4">42.3590384</data>
+  <data key="d5">-71.0598148</data>
+  <data key="d6">3</data>
+</node>
+<node id="61483482">
+  <data key="d4">42.3591853</data>
+  <data key="d5">-71.0616419</data>
+  <data key="d6">3</data>
+</node>
+<node id="61483487">
+  <data key="d4">42.3591116</data>
+  <data key="d5">-71.0624143</data>
+  <data key="d6">3</data>
+</node>
+<node id="61493631">
+  <data key="d4">42.3590775</data>
+  <data key="d5">-71.0554679</data>
+  <data key="d6">3</data>
+</node>
+<node id="61519547">
+  <data key="d4">42.3590958</data>
+  <data key="d5">-71.0589449</data>
+  <data key="d6">3</data>
+</node>
+<node id="61519549">
+  <data key="d4">42.3590003</data>
+  <data key="d5">-71.058625</data>
+  <data key="d6">3</data>
+</node>
+<node id="417625610">
+  <data key="d4">42.358061</data>
+  <data key="d5">-71.0565502</data>
+  <data key="d6">3</data>
+</node>
+<node id="731633442">
+  <data key="d4">42.3592749</data>
+  <data key="d5">-71.0594721</data>
+  <data key="d7">crossing</data>
+  <data key="d6">3</data>
+</node>
+<node id="1047223939">
+  <data key="d4">42.3602293</data>
+  <data key="d5">-71.0572906</data>
+  <data key="d6">4</data>
+</node>
+<node id="1195530084">
+  <data key="d4">42.3581477</data>
+  <data key="d5">-71.0555206</data>
+  <data key="d6">3</data>
+</node>
+<node id="1196431205">
+  <data key="d4">42.3607208</data>
+  <data key="d5">-71.0558935</data>
+  <data key="d7">traffic_signals</data>
+  <data key="d6">3</data>
+</node>
+<node id="1522224154">
+  <data key="d4">42.3609945</data>
+  <data key="d5">-71.0612496</data>
+  <data key="d6">4</data>
+</node>
+<node id="2095827214">
+  <data key="d4">42.3613815</data>
+  <data key="d5">-71.0553213</data>
+  <data key="d6">3</data>
+</node>
+<node id="4257835055">
+  <data key="d4">42.3589984</data>
+  <data key="d5">-71.0559131</data>
+  <data key="d6">3</data>
+</node>
+<node id="5213494631">
+  <data key="d4">42.3626541</data>
+  <data key="d5">-71.056006</data>
+  <data key="d6">3</data>
+</node>
+<node id="7011549600">
+  <data key="d4">42.3581481</data>
+  <data key="d5">-71.0620299</data>
+  <data key="d6">3</data>
+</node>
+<node id="8039967673">
+  <data key="d4">42.3598564</data>
+  <data key="d5">-71.0615183</data>
+  <data key="d6">2</data>
+</node>
+<node id="8741453309">
+  <data key="d4">42.3603767</data>
+  <data key="d5">-71.0567367</data>
+  <data key="d6">4</data>
+</node>
+<node id="8741453602">
+  <data key="d4">42.3603195</data>
+  <data key="d5">-71.0571626</data>
+  <data key="d6">4</data>
+</node>
+<node id="8741453603">
+  <data key="d4">42.360238</data>
+  <data key="d5">-71.0571395</data>
+  <data key="d6">4</data>
+</node>
+<node id="12195592929">
+  <data key="d4">42.3585661</data>
+  <data key="d5">-71.0622073</data>
+  <data key="d6">1</data>
+</node>
+<edge source="61339916" target="1196431205" id="0">
+  <data key="d8">533466403</data>
+  <data key="d9">3</data>
+  <data key="d10">North Street</data>
+  <data key="d11">secondary</data>
+  <data key="d12">25 mph</data>
+  <data key="d13">23.2</data>
+  <data key="d14">False</data>
+  <data key="d15">False</data>
+  <data key="d16">53.603</data>
+  <data key="d17">LINESTRING (-71.0555242 42.3611165, -71.0556209 42.360996, -71.0557689 42.3608276, -71.055806 42.3607928, -71.0558337 42.3607669, -71.0558935 42.3607208)</data>
+</edge>
+<edge source="61339916" target="2095827214" id="0">
+  <data key="d8">533466405</data>
+  <data key="d14">False</data>
+  <data key="d9">3</data>
+  <data key="d10">North Street</data>
+  <data key="d11">secondary</data>
+  <data key="d12">25 mph</data>
+  <data key="d13">23.2</data>
+  <data key="d15">False</data>
+  <data key="d16">33.856</data>
+  <data key="d17">LINESTRING (-71.0555242 42.3611165, -71.0554514 42.3612124, -71.0553213 42.3613815)</data>
+</edge>
+<edge source="61339951" target="61339977" id="0">
+  <data key="d8">8641560</data>
+  <data key="d14">False</data>
+  <data key="d9">4</data>
+  <data key="d10">New Chardon Street</data>
+  <data key="d11">primary</data>
+  <data key="d12">25 mph</data>
+  <data key="d13">24.4</data>
+  <data key="d15">False</data>
+  <data key="d16">76.18</data>
+  <data key="d17">LINESTRING (-71.0608897 42.3627357, -71.0610183 42.3626985, -71.0615497 42.3625382, -71.061744 42.36247)</data>
+</edge>
+<edge source="61339951" target="61355410" id="0">
+  <data key="d8">8644647</data>
+  <data key="d14">False</data>
+  <data key="d9">2</data>
+  <data key="d10">Bowker Street</data>
+  <data key="d11">unclassified</data>
+  <data key="d13">12.2</data>
+  <data key="d15">True</data>
+  <data key="d16">94.168</data>
+  <data key="d17">LINESTRING (-71.0608897 42.3627357, -71.06084 42.36265, -71.0601173 42.3621182)</data>
+</edge>
+<edge source="61339977" target="61352245" id="0">
+  <data key="d8">8641560</data>
+  <data key="d14">False</data>
+  <data key="d9">4</data>
+  <data key="d10">New Chardon Street</data>
+  <data key="d11">primary</data>
+  <data key="d12">25 mph</data>
+  <data key="d13">24.4</data>
+  <data key="d15">False</data>
+  <data key="d16">53.097</data>
+  <data key="d17">LINESTRING (-71.061744 42.36247, -71.0618701 42.3624184, -71.0619965 42.3623541, -71.062147 42.3622653, -71.0622102 42.3622194, -71.0622203 42.3622121, -71.0622571 42.3621836)</data>
+</edge>
+<edge source="61339977" target="61339951" id="0">
+  <data key="d8">8641560</data>
+  <data key="d14">False</data>
+  <data key="d9">4</data>
+  <data key="d10">New Chardon Street</data>
+  <data key="d11">primary</data>
+  <data key="d12">25 mph</data>
+  <data key="d13">24.4</data>
+  <data key="d15">True</data>
+  <data key="d16">76.17999999999999</data>
+  <data key="d17">LINESTRING (-71.061744 42.36247, -71.0615497 42.3625382, -71.0610183 42.3626985, -71.0608897 42.3627357)</data>
+</edge>
+<edge source="61339977" target="61355410" id="0">
+  <data key="d8">8650674</data>
+  <data key="d14">True</data>
+  <data key="d9">2</data>
+  <data key="d10">Hawkins Street</data>
+  <data key="d11">unclassified</data>
+  <data key="d13">12.2</data>
+  <data key="d15">False</data>
+  <data key="d16">176.878</data>
+  <data key="d17">LINESTRING (-71.061744 42.36247, -71.0615928 42.3623674, -71.0607648 42.3617761, -71.0601802 42.362085, -71.0601173 42.3621182)</data>
+</edge>
+<edge source="61340487" target="61519549" id="0">
+  <data key="d8">8646962</data>
+  <data key="d14">True</data>
+  <data key="d9">2</data>
+  <data key="d10">Court Street</data>
+  <data key="d11">primary</data>
+  <data key="d12">25 mph</data>
+  <data key="d13">14.6</data>
+  <data key="d15">False</data>
+  <data key="d16">67.921</data>
+  <data key="d17">LINESTRING (-71.0578304 42.3588328, -71.0579127 42.3588448, -71.0585871 42.3589924, -71.058625 42.3590003)</data>
+</edge>
+<edge source="61340497" target="61365039" id="0">
+  <data key="d8">8647891</data>
+  <data key="d14">True</data>
+  <data key="d9">2</data>
+  <data key="d10">Water Street</data>
+  <data key="d11">secondary</data>
+  <data key="d12">25 mph</data>
+  <data key="d13">16.5</data>
+  <data key="d15">False</data>
+  <data key="d16">63.721000000000004</data>
+  <data key="d17">LINESTRING (-71.058094 42.357663, -71.0580308 42.357648, -71.057887 42.357614, -71.057531 42.357579, -71.0574119 42.3575796, -71.057332 42.35758)</data>
+</edge>
+<edge source="61340497" target="61340487" id="0">
+  <data key="d8">63104564</data>
+  <data key="d14">True</data>
+  <data key="d9">1</data>
+  <data key="d10">Washington Street</data>
+  <data key="d11">secondary</data>
+  <data key="d12">25 mph</data>
+  <data key="d13">16.8</data>
+  <data key="d15">False</data>
+  <data key="d16">134.068</data>
+  <data key="d17">LINESTRING (-71.058094 42.357663, -71.057958 42.357842, -71.0578824 42.3580673, -71.057855 42.358151, -71.0578422 42.3582966, -71.057838 42.358616, -71.0578335 42.358745, -71.0578304 42.3588328)</data>
+</edge>
+<edge source="61340636" target="61483482" id="0">
+  <data key="d8">8650349</data>
+  <data key="d14">True</data>
+  <data key="d9">2</data>
+  <data key="d10">Somerset Street</data>
+  <data key="d11">secondary</data>
+  <data key="d12">25 mph</data>
+  <data key="d13">11.6</data>
+  <data key="d15">False</data>
+  <data key="d16">103.626</data>
+  <data key="d17">LINESTRING (-71.0614958 42.358275, -71.0614975 42.3583595, -71.0615039 42.3586792, -71.0615112 42.3587386, -71.0615129 42.3587521, -71.0615142 42.3587628, -71.0615594 42.3590888, -71.0615664 42.3591037, -71.0615783 42.3591289, -71.0616068 42.3591579, -71.0616419 42.3591853)</data>
+</edge>
+<edge source="61340636" target="61367840" id="0">
+  <data key="d8">8866322</data>
+  <data key="d14">False</data>
+  <data key="d9">2</data>
+  <data key="d10">Beacon Street</data>
+  <data key="d11">primary</data>
+  <data key="d12">25 mph</data>
+  <data key="d13">15.2</data>
+  <data key="d15">False</data>
+  <data key="d16">19.292</data>
+  <data key="d17">LINESTRING (-71.0614958 42.358275, -71.0614257 42.3582649, -71.0612733 42.3582214)</data>
+</edge>
+<edge source="61350688" target="61425203" id="0">
+  <data key="d8">103553904</data>
+  <data key="d9">2</data>
+  <data key="d10">Kilby Street</data>
+  <data key="d11">residential</data>
+  <data key="d12">25 mph</data>
+  <data key="d13">11.9</data>
+  <data key="d14">False</data>
+  <data key="d15">False</data>
+  <data key="d16">17.812</data>
+  <data key="d17">LINESTRING (-71.0552902 42.3576505, -71.0553345 42.3577458, -71.0553606 42.357802)</data>
+</edge>
+<edge source="61352245" target="61339977" id="0">
+  <data key="d8">8641560</data>
+  <data key="d14">False</data>
+  <data key="d9">4</data>
+  <data key="d10">New Chardon Street</data>
+  <data key="d11">primary</data>
+  <data key="d12">25 mph</data>
+  <data key="d13">24.4</data>
+  <data key="d15">True</data>
+  <data key="d16">53.09700000000001</data>
+  <data key="d17">LINESTRING (-71.0622571 42.3621836, -71.0622203 42.3622121, -71.0622102 42.3622194, -71.062147 42.3622653, -71.0619965 42.3623541, -71.0618701 42.3624184, -71.061744 42.36247)</data>
+</edge>
+<edge source="61352245" target="61430123" id="0">
+  <data key="d8">8651839</data>
+  <data key="d14">True</data>
+  <data key="d9">1</data>
+  <data key="d10">Bulfinch Place</data>
+  <data key="d11">residential</data>
+  <data key="d12">25 mph</data>
+  <data key="d15">False</data>
+  <data key="d16">150.011</data>
+  <data key="d17">LINESTRING (-71.0622571 42.3621836, -71.0621689 42.3621224, -71.061753 42.3618227, -71.061678 42.3617377, -71.0610492 42.3613076, -71.0609552 42.3612416)</data>
+</edge>
+<edge source="61352448" target="61352485" id="0">
+  <data key="d8">[1353979192, 1456174970, 533511492]</data>
+  <data key="d14">False</data>
+  <data key="d9">7</data>
+  <data key="d10">Congress Street</data>
+  <data key="d11">primary</data>
+  <data key="d12">25 mph</data>
+  <data key="d15">False</data>
+  <data key="d16">82.918</data>
+  <data key="d17">LINESTRING (-71.0578872 42.3618291, -71.0579855 42.3619403, -71.0581737 42.3621531, -71.0583231 42.3623224, -71.0583411 42.3623428, -71.0584391 42.3624534)</data>
+</edge>
+<edge source="61352448" target="1047223939" id="0">
+  <data key="d8">[426487621, 1223509838]</data>
+  <data key="d14">True</data>
+  <data key="d9">3</data>
+  <data key="d10">Congress Street</data>
+  <data key="d11">primary</data>
+  <data key="d12">25 mph</data>
+  <data key="d13">30.2</data>
+  <data key="d15">False</data>
+  <data key="d16">185.023</data>
+  <data key="d17">LINESTRING (-71.0578872 42.3618291, -71.0578573 42.3617296, -71.0578359 42.3616772, -71.0578083 42.3616211, -71.0577891 42.3615818, -71.0577664 42.3615376, -71.05774 42.3614944, -71.0577082 42.3614424, -71.0576891 42.3614123, -71.0576618 42.3613596, -71.0576323 42.3613022, -71.0575848 42.3611952, -71.0575452 42.3610955, -71.0575089 42.3609901, -71.0574787 42.3608833, -71.0574225 42.3606853, -71.0573251 42.3603457, -71.0573166 42.360317, -71.0572906 42.3602293)</data>
+</edge>
+<edge source="61352474" target="61363376" id="0">
+  <data key="d8">63106577</data>
+  <data key="d14">False</data>
+  <data key="d9">3</data>
+  <data key="d10">Hanover Street</data>
+  <data key="d11">residential</data>
+  <data key="d12">25 mph</data>
+  <data key="d13">19.5</data>
+  <data key="d15">True</data>
+  <data key="d16">27.732</data>
+  <data key="d17">LINESTRING (-71.0575896 42.361535, -71.0575108 42.3615789, -71.0573218 42.3616868)</data>
+</edge>
+<edge source="61352474" target="61352448" id="0">
+  <data key="d8">1160123819</data>
+  <data key="d14">True</data>
+  <data key="d9">3</data>
+  <data key="d10">Congress Street</data>
+  <data key="d11">primary</data>
+  <data key="d12">25 mph</data>
+  <data key="d13">30.2</data>
+  <data key="d15">False</data>
+  <data key="d16">41.245000000000005</data>
+  <data key="d17">LINESTRING (-71.0575896 42.361535, -71.0576225 42.3615899, -71.0576578 42.3616392, -71.0576944 42.3616785, -71.0577363 42.3617149, -71.0577762 42.3617463, -71.0578872 42.3618291)</data>
+</edge>
+<edge source="61352485" target="61430123" id="0">
+  <data key="d8">[1323781936, 8644931, 426487635]</data>
+  <data key="d14">False</data>
+  <data key="d9">['2', '4']</data>
+  <data key="d10">Sudbury Street</data>
+  <data key="d11">primary</data>
+  <data key="d12">25 mph</data>
+  <data key="d13">25.6</data>
+  <data key="d15">True</data>
+  <data key="d16">246.88</data>
+  <data key="d17">LINESTRING (-71.0584391 42.3624534, -71.0585045 42.362427, -71.0585678 42.3624006, -71.0586426 42.3623661, -71.058674 42.3623528, -71.0589111 42.3622443, -71.0592653 42.362072, -71.0593507 42.3620305, -71.0600686 42.3616807, -71.0607872 42.3613371, -71.0608318 42.3613147, -71.0608733 42.3612921, -71.0609112 42.3612689, -71.0609266 42.3612593, -71.0609552 42.3612416)</data>
+</edge>
+<edge source="61352485" target="61410462" id="0">
+  <data key="d8">591493143</data>
+  <data key="d14">True</data>
+  <data key="d9">3</data>
+  <data key="d10">Sudbury Street</data>
+  <data key="d11">primary</data>
+  <data key="d12">25 mph</data>
+  <data key="d13">25.6</data>
+  <data key="d15">False</data>
+  <data key="d16">84.447</data>
+  <data key="d17">LINESTRING (-71.0584391 42.3624534, -71.0583646 42.362481, -71.0583026 42.3625031, -71.0582203 42.3625343, -71.0579631 42.3626182, -71.0576751 42.3627147, -71.057647 42.3627241, -71.0575798 42.3627483, -71.0575088 42.3627758)</data>
+</edge>
+<edge source="61352485" target="61352448" id="0">
+  <data key="d8">[1353979192, 1456174970, 533511492]</data>
+  <data key="d14">False</data>
+  <data key="d9">7</data>
+  <data key="d10">Congress Street</data>
+  <data key="d11">primary</data>
+  <data key="d12">25 mph</data>
+  <data key="d15">True</data>
+  <data key="d16">82.918</data>
+  <data key="d17">LINESTRING (-71.0584391 42.3624534, -71.0583411 42.3623428, -71.0583231 42.3623224, -71.0581737 42.3621531, -71.0579855 42.3619403, -71.0578872 42.3618291)</data>
+</edge>
+<edge source="61354584" target="61340497" id="0">
+  <data key="d8">63104564</data>
+  <data key="d14">True</data>
+  <data key="d9">1</data>
+  <data key="d10">Washington Street</data>
+  <data key="d11">secondary</data>
+  <data key="d12">25 mph</data>
+  <data key="d13">16.8</data>
+  <data key="d15">False</data>
+  <data key="d16">33.629999999999995</data>
+  <data key="d17">LINESTRING (-71.0583373 42.3574198, -71.0582188 42.3575382, -71.058094 42.357663)</data>
+</edge>
+<edge source="61354588" target="61354591" id="0">
+  <data key="d8">8638252</data>
+  <data key="d14">True</data>
+  <data key="d9">1</data>
+  <data key="d10">School Street</data>
+  <data key="d11">secondary</data>
+  <data key="d12">25 mph</data>
+  <data key="d13">11.6</data>
+  <data key="d15">False</data>
+  <data key="d16">32.075</data>
+</edge>
+<edge source="61354590" target="61354588" id="0">
+  <data key="d8">8638252</data>
+  <data key="d14">True</data>
+  <data key="d9">1</data>
+  <data key="d10">School Street</data>
+  <data key="d11">secondary</data>
+  <data key="d12">25 mph</data>
+  <data key="d13">11.6</data>
+  <data key="d15">False</data>
+  <data key="d16">63.16</data>
+  <data key="d17">LINESTRING (-71.0604465 42.3579952, -71.0603693 42.3579738, -71.0597269 42.3577955)</data>
+</edge>
+<edge source="61354590" target="61367840" id="0">
+  <data key="d8">8866322</data>
+  <data key="d14">False</data>
+  <data key="d9">2</data>
+  <data key="d10">Beacon Street</data>
+  <data key="d11">primary</data>
+  <data key="d12">25 mph</data>
+  <data key="d13">15.2</data>
+  <data key="d15">True</data>
+  <data key="d16">72.443</data>
+  <data key="d17">LINESTRING (-71.0604465 42.3579952, -71.0605651 42.3580283, -71.0605937 42.3580361, -71.0612733 42.3582214)</data>
+</edge>
+<edge source="61354591" target="61354584" id="0">
+  <data key="d8">8638252</data>
+  <data key="d14">True</data>
+  <data key="d9">1</data>
+  <data key="d10">School Street</data>
+  <data key="d11">secondary</data>
+  <data key="d12">25 mph</data>
+  <data key="d13">11.6</data>
+  <data key="d15">False</data>
+  <data key="d16">89.51</data>
+  <data key="d17">LINESTRING (-71.05936 42.357697, -71.0593102 42.3576845, -71.0588073 42.3575473, -71.0584785 42.3574581, -71.0584617 42.3574535, -71.0584351 42.3574463, -71.0583373 42.3574198)</data>
+</edge>
+<edge source="61355410" target="61339951" id="0">
+  <data key="d8">8644647</data>
+  <data key="d14">False</data>
+  <data key="d9">2</data>
+  <data key="d10">Bowker Street</data>
+  <data key="d11">unclassified</data>
+  <data key="d13">12.2</data>
+  <data key="d15">False</data>
+  <data key="d16">94.168</data>
+  <data key="d17">LINESTRING (-71.0601173 42.3621182, -71.06084 42.36265, -71.0608897 42.3627357)</data>
+</edge>
+<edge source="61361176" target="61463265" id="0">
+  <data key="d8">[879039476, 8644957]</data>
+  <data key="d14">True</data>
+  <data key="d9">2</data>
+  <data key="d10">Cambridge Street</data>
+  <data key="d11">primary</data>
+  <data key="d12">25 mph</data>
+  <data key="d13">30.2</data>
+  <data key="d15">False</data>
+  <data key="d16">255.12399999999997</data>
+  <data key="d17">LINESTRING (-71.061328 42.3608688, -71.0612848 42.3608545, -71.0611399 42.3608045, -71.0611195 42.3607979, -71.0610775 42.3607825, -71.0610443 42.3607696, -71.0610108 42.3607552, -71.0609508 42.3607281, -71.0608867 42.3606967, -71.0608219 42.3606649, -71.0607649 42.360634, -71.0607091 42.3606019, -71.0606581 42.360571, -71.0605981 42.3605319, -71.0605435 42.3604933, -71.0604901 42.3604546, -71.0604307 42.3604058, -71.0603359 42.3603215, -71.0602844 42.3602698, -71.0602334 42.360216, -71.0601775 42.3601553, -71.0601339 42.3600973, -71.0600866 42.3600314, -71.0600376 42.3599608, -71.0599812 42.3598611, -71.0599512 42.3598002, -71.0599343 42.3597626, -71.0599176 42.3597228, -71.0598965 42.3596678, -71.0598841 42.3596268, -71.0598748 42.3595925, -71.0598716 42.3595807, -71.0598584 42.3595302, -71.0598492 42.3594845, -71.0598415 42.3594449, -71.0598355 42.3594061, -71.0598307 42.3593638, -71.0598275 42.3593257, -71.0598246 42.3592757, -71.0598182 42.3591799, -71.059814 42.3591134, -71.0598132 42.3590912, -71.059813 42.3590646, -71.0598148 42.3590384)</data>
+</edge>
+<edge source="61361176" target="8039967673" id="0">
+  <data key="d8">8865420</data>
+  <data key="d9">2</data>
+  <data key="d10">Somerset Street</data>
+  <data key="d11">secondary</data>
+  <data key="d12">25 mph</data>
+  <data key="d13">11.6</data>
+  <data key="d14">False</data>
+  <data key="d15">False</data>
+  <data key="d16">113.853</data>
+  <data key="d17">LINESTRING (-71.061328 42.3608688, -71.0613382 42.3608502, -71.0613483 42.3608299, -71.0613574 42.3608069, -71.0613659 42.3607812, -71.0613743 42.3607513, -71.0613805 42.3607213, -71.0614335 42.3604011, -71.0614525 42.3602862, -71.0614724 42.3601662, -71.0614783 42.3601275, -71.0615183 42.3598564)</data>
+</edge>
+<edge source="61361176" target="1522224154" id="0">
+  <data key="d8">426456763</data>
+  <data key="d9">3</data>
+  <data key="d10">New Sudbury Street</data>
+  <data key="d11">primary</data>
+  <data key="d12">25 mph</data>
+  <data key="d13">25.6</data>
+  <data key="d14">False</data>
+  <data key="d15">False</data>
+  <data key="d16">15.399</data>
+  <data key="d17">LINESTRING (-71.061328 42.3608688, -71.0613044 42.3609104, -71.0612807 42.3609474, -71.0612592 42.3609779, -71.0612496 42.3609945)</data>
+</edge>
+<edge source="61363376" target="61352474" id="0">
+  <data key="d8">63106577</data>
+  <data key="d14">False</data>
+  <data key="d9">3</data>
+  <data key="d10">Hanover Street</data>
+  <data key="d11">residential</data>
+  <data key="d12">25 mph</data>
+  <data key="d13">19.5</data>
+  <data key="d15">False</data>
+  <data key="d16">27.732</data>
+  <data key="d17">LINESTRING (-71.0573218 42.3616868, -71.0575108 42.3615789, -71.0575896 42.361535)</data>
+</edge>
+<edge source="61363376" target="61436554" id="0">
+  <data key="d8">[63106577, 8638991]</data>
+  <data key="d14">False</data>
+  <data key="d9">3</data>
+  <data key="d10">Hanover Street</data>
+  <data key="d11">residential</data>
+  <data key="d12">25 mph</data>
+  <data key="d13">19.5</data>
+  <data key="d15">True</data>
+  <data key="d16">60.277</data>
+  <data key="d17">LINESTRING (-71.0573218 42.3616868, -71.0569477 42.3618989, -71.0567402 42.3620172)</data>
+</edge>
+<edge source="61365039" target="61422230" id="0">
+  <data key="d8">[1188194571, 426489348]</data>
+  <data key="d14">True</data>
+  <data key="d9">2</data>
+  <data key="d10">Water Street</data>
+  <data key="d11">secondary</data>
+  <data key="d12">25 mph</data>
+  <data key="d13">16.5</data>
+  <data key="d15">False</data>
+  <data key="d16">75.53</data>
+  <data key="d17">LINESTRING (-71.057332 42.35758, -71.057259 42.3575803, -71.0567952 42.3575824, -71.0565092 42.3575837, -71.0564128 42.3575841)</data>
+</edge>
+<edge source="61367838" target="61367840" id="0">
+  <data key="d8">8648527</data>
+  <data key="d9">2</data>
+  <data key="d10">Tremont Place</data>
+  <data key="d11">unclassified</data>
+  <data key="d13">11.0</data>
+  <data key="d14">False</data>
+  <data key="d15">False</data>
+  <data key="d16">52.912</data>
+  <data key="d17">LINESTRING (-71.061485 42.357772, -71.0612997 42.3581653, -71.0612733 42.3582214)</data>
+</edge>
+<edge source="61367840" target="61367838" id="0">
+  <data key="d8">8648527</data>
+  <data key="d9">2</data>
+  <data key="d10">Tremont Place</data>
+  <data key="d11">unclassified</data>
+  <data key="d13">11.0</data>
+  <data key="d14">False</data>
+  <data key="d15">True</data>
+  <data key="d16">52.912</data>
+  <data key="d17">LINESTRING (-71.0612733 42.3582214, -71.0612997 42.3581653, -71.061485 42.357772)</data>
+</edge>
+<edge source="61367840" target="61354590" id="0">
+  <data key="d8">8866322</data>
+  <data key="d14">False</data>
+  <data key="d9">2</data>
+  <data key="d10">Beacon Street</data>
+  <data key="d11">primary</data>
+  <data key="d12">25 mph</data>
+  <data key="d13">15.2</data>
+  <data key="d15">False</data>
+  <data key="d16">72.443</data>
+  <data key="d17">LINESTRING (-71.0612733 42.3582214, -71.0605937 42.3580361, -71.0605651 42.3580283, -71.0604465 42.3579952)</data>
+</edge>
+<edge source="61367840" target="61340636" id="0">
+  <data key="d8">8866322</data>
+  <data key="d14">False</data>
+  <data key="d9">2</data>
+  <data key="d10">Beacon Street</data>
+  <data key="d11">primary</data>
+  <data key="d12">25 mph</data>
+  <data key="d13">15.2</data>
+  <data key="d15">True</data>
+  <data key="d16">19.292</data>
+  <data key="d17">LINESTRING (-71.0612733 42.3582214, -71.0614257 42.3582649, -71.0614958 42.358275)</data>
+</edge>
+<edge source="61376981" target="8741453603" id="0">
+  <data key="d8">[8638352, 426487627]</data>
+  <data key="d14">True</data>
+  <data key="d9">['2', '3']</data>
+  <data key="d10">Congress Street</data>
+  <data key="d11">primary</data>
+  <data key="d12">25 mph</data>
+  <data key="d13">30.2</data>
+  <data key="d15">False</data>
+  <data key="d16">153.88400000000001</data>
+  <data key="d17">LINESTRING (-71.0568043 42.3588803, -71.056802 42.3589206, -71.0567972 42.3590023, -71.0567974 42.3590179, -71.056799 42.3590342, -71.0568024 42.359052, -71.0570381 42.3598812, -71.0570472 42.3599134, -71.0571042 42.3601172, -71.0571121 42.3601464, -71.0571395 42.360238)</data>
+</edge>
+<edge source="61376981" target="417625610" id="0">
+  <data key="d8">[944109700, 8651340, 944116814]</data>
+  <data key="d14">False</data>
+  <data key="d9">4</data>
+  <data key="d10">Congress Street</data>
+  <data key="d11">primary</data>
+  <data key="d12">25 mph</data>
+  <data key="d13">16.2</data>
+  <data key="d15">True</data>
+  <data key="d16">93.503</data>
+  <data key="d17">LINESTRING (-71.0568043 42.3588803, -71.0567915 42.3588527, -71.0567827 42.3588332, -71.0567751 42.3588142, -71.0567652 42.3587855, -71.056754 42.3587487, -71.0566718 42.3584723, -71.0565654 42.3581172, -71.0565502 42.358061)</data>
+</edge>
+<edge source="61376981" target="61365039" id="0">
+  <data key="d8">747090068</data>
+  <data key="d14">True</data>
+  <data key="d9">2</data>
+  <data key="d10">Devonshire Street</data>
+  <data key="d11">secondary</data>
+  <data key="d12">25 mph</data>
+  <data key="d13">16.5</data>
+  <data key="d15">False</data>
+  <data key="d16">162.658</data>
+  <data key="d17">LINESTRING (-71.0568043 42.3588803, -71.0569022 42.3588431, -71.0569265 42.3588319, -71.0569482 42.3588196, -71.0569951 42.3587883, -71.0571862 42.3586693, -71.0572008 42.3586597, -71.0572145 42.3586494, -71.0572262 42.3586397, -71.0572354 42.3586305, -71.0572447 42.3586194, -71.0572501 42.3586105, -71.0572541 42.3586004, -71.0572563 42.3585899, -71.0572669 42.358457, -71.0572806 42.3582819, -71.0573286 42.3576356, -71.057332 42.35758)</data>
+</edge>
+<edge source="61376981" target="61340487" id="0">
+  <data key="d8">846628946</data>
+  <data key="d14">True</data>
+  <data key="d9">2</data>
+  <data key="d10">State Street</data>
+  <data key="d11">primary</data>
+  <data key="d12">25 mph</data>
+  <data key="d13">16.5</data>
+  <data key="d15">False</data>
+  <data key="d16">84.551</data>
+  <data key="d17">LINESTRING (-71.0568043 42.3588803, -71.0571138 42.3588625, -71.0577081 42.3588283, -71.0577444 42.3588285, -71.0578304 42.3588328)</data>
+</edge>
+<edge source="61410462" target="61436523" id="0">
+  <data key="d8">401265367</data>
+  <data key="d14">True</data>
+  <data key="d10">John F. Fitzgerald Surface Road</data>
+  <data key="d11">primary</data>
+  <data key="d12">25 mph</data>
+  <data key="d13">17.1</data>
+  <data key="d15">False</data>
+  <data key="d16">107.937</data>
+  <data key="d17">LINESTRING (-71.0575088 42.3627758, -71.0574204 42.3627114, -71.05727 42.362608, -71.057005 42.3624401, -71.0567083 42.3622666, -71.0566197 42.362217, -71.0565628 42.3621856, -71.0565019 42.3621539)</data>
+</edge>
+<edge source="61422230" target="61425203" id="0">
+  <data key="d8">8650337</data>
+  <data key="d14">True</data>
+  <data key="d9">1</data>
+  <data key="d10">Water Street</data>
+  <data key="d11">residential</data>
+  <data key="d12">25 mph</data>
+  <data key="d13">16.5</data>
+  <data key="d15">False</data>
+  <data key="d16">90.002</data>
+  <data key="d17">LINESTRING (-71.0564128 42.3575841, -71.0563412 42.3575859, -71.0563116 42.3575899, -71.0562798 42.357594, -71.0554736 42.3577765, -71.0554323 42.3577857, -71.0553606 42.357802)</data>
+</edge>
+<edge source="61422230" target="417625610" id="0">
+  <data key="d8">944109700</data>
+  <data key="d14">False</data>
+  <data key="d9">4</data>
+  <data key="d10">Congress Street</data>
+  <data key="d11">primary</data>
+  <data key="d12">25 mph</data>
+  <data key="d13">16.2</data>
+  <data key="d15">False</data>
+  <data key="d16">54.244</data>
+  <data key="d17">LINESTRING (-71.0564128 42.3575841, -71.0564169 42.3576128, -71.0564223 42.3576396, -71.0564531 42.3577422, -71.0565502 42.358061)</data>
+</edge>
+<edge source="61425203" target="61350688" id="0">
+  <data key="d8">103553904</data>
+  <data key="d9">2</data>
+  <data key="d10">Kilby Street</data>
+  <data key="d11">residential</data>
+  <data key="d12">25 mph</data>
+  <data key="d13">11.9</data>
+  <data key="d14">False</data>
+  <data key="d15">True</data>
+  <data key="d16">17.812</data>
+  <data key="d17">LINESTRING (-71.0553606 42.357802, -71.0553345 42.3577458, -71.0552902 42.3576505)</data>
+</edge>
+<edge source="61425203" target="61425231" id="0">
+  <data key="d8">103553906</data>
+  <data key="d14">True</data>
+  <data key="d9">1</data>
+  <data key="d10">Kilby Street</data>
+  <data key="d11">residential</data>
+  <data key="d12">25 mph</data>
+  <data key="d13">11.9</data>
+  <data key="d15">False</data>
+  <data key="d16">21.203000000000003</data>
+  <data key="d17">LINESTRING (-71.0553606 42.357802, -71.0553789 42.3578417, -71.0554434 42.3579826)</data>
+</edge>
+<edge source="61425213" target="417625610" id="0">
+  <data key="d8">8647849</data>
+  <data key="d14">True</data>
+  <data key="d9">1</data>
+  <data key="d10">Exchange Place</data>
+  <data key="d11">residential</data>
+  <data key="d12">25 mph</data>
+  <data key="d13">10.4</data>
+  <data key="d15">False</data>
+  <data key="d16">83.39000000000001</data>
+  <data key="d17">LINESTRING (-71.055579 42.3582761, -71.0556374 42.3582614, -71.0560777 42.3581512, -71.0564248 42.3580813, -71.0564611 42.358073, -71.0565502 42.358061)</data>
+</edge>
+<edge source="61425213" target="4257835055" id="0">
+  <data key="d8">103553906</data>
+  <data key="d14">True</data>
+  <data key="d9">1</data>
+  <data key="d10">Kilby Street</data>
+  <data key="d11">residential</data>
+  <data key="d12">25 mph</data>
+  <data key="d13">11.9</data>
+  <data key="d15">False</data>
+  <data key="d16">84.87899999999999</data>
+  <data key="d17">LINESTRING (-71.055579 42.3582761, -71.055868 42.3589024, -71.0558819 42.3589328, -71.0559131 42.3589984)</data>
+</edge>
+<edge source="61425231" target="1195530084" id="0">
+  <data key="d8">103553906</data>
+  <data key="d14">True</data>
+  <data key="d9">1</data>
+  <data key="d10">Kilby Street</data>
+  <data key="d11">residential</data>
+  <data key="d12">25 mph</data>
+  <data key="d13">11.9</data>
+  <data key="d15">False</data>
+  <data key="d16">19.423</data>
+</edge>
+<edge source="61430123" target="61352485" id="0">
+  <data key="d8">[1323781936, 426487635, 8644931]</data>
+  <data key="d14">False</data>
+  <data key="d9">['2', '4']</data>
+  <data key="d10">Sudbury Street</data>
+  <data key="d11">primary</data>
+  <data key="d12">25 mph</data>
+  <data key="d13">25.6</data>
+  <data key="d15">False</data>
+  <data key="d16">246.87999999999997</data>
+  <data key="d17">LINESTRING (-71.0609552 42.3612416, -71.0609266 42.3612593, -71.0609112 42.3612689, -71.0608733 42.3612921, -71.0608318 42.3613147, -71.0607872 42.3613371, -71.0600686 42.3616807, -71.0593507 42.3620305, -71.0592653 42.362072, -71.0589111 42.3622443, -71.058674 42.3623528, -71.0586426 42.3623661, -71.0585678 42.3624006, -71.0585045 42.362427, -71.0584391 42.3624534)</data>
+</edge>
+<edge source="61430123" target="1522224154" id="0">
+  <data key="d8">1323781936</data>
+  <data key="d14">False</data>
+  <data key="d9">4</data>
+  <data key="d10">Sudbury Street</data>
+  <data key="d11">primary</data>
+  <data key="d12">25 mph</data>
+  <data key="d13">25.6</data>
+  <data key="d15">True</data>
+  <data key="d16">36.759</data>
+  <data key="d17">LINESTRING (-71.0609552 42.3612416, -71.0610005 42.3612116, -71.0610435 42.3611816, -71.0610888 42.3611479, -71.0611305 42.3611143, -71.0611405 42.3611056, -71.0611682 42.3610815, -71.0611939 42.3610566, -71.061216 42.3610321, -71.0612176 42.3610301, -71.0612496 42.3609945)</data>
+</edge>
+<edge source="61436523" target="61436554" id="0">
+  <data key="d8">8638991</data>
+  <data key="d14">False</data>
+  <data key="d9">3</data>
+  <data key="d10">Hanover Street</data>
+  <data key="d11">residential</data>
+  <data key="d12">25 mph</data>
+  <data key="d13">19.5</data>
+  <data key="d15">False</data>
+  <data key="d16">24.787</data>
+  <data key="d17">LINESTRING (-71.0565019 42.3621539, -71.0565834 42.3621066, -71.0566321 42.3620788, -71.0567402 42.3620172)</data>
+</edge>
+<edge source="61436523" target="61436571" id="0">
+  <data key="d8">426484913</data>
+  <data key="d14">False</data>
+  <data key="d9">4</data>
+  <data key="d10">Hanover Street</data>
+  <data key="d11">residential</data>
+  <data key="d12">25 mph</data>
+  <data key="d13">19.5</data>
+  <data key="d15">True</data>
+  <data key="d16">71.295</data>
+  <data key="d17">LINESTRING (-71.0565019 42.3621539, -71.0564243 42.3621973, -71.0563488 42.3622403, -71.0559603 42.3624618, -71.0559146 42.3624878, -71.0558143 42.362545)</data>
+</edge>
+<edge source="61436554" target="61363376" id="0">
+  <data key="d8">[63106577, 8638991]</data>
+  <data key="d14">False</data>
+  <data key="d9">3</data>
+  <data key="d10">Hanover Street</data>
+  <data key="d11">residential</data>
+  <data key="d12">25 mph</data>
+  <data key="d13">19.5</data>
+  <data key="d15">False</data>
+  <data key="d16">60.277</data>
+  <data key="d17">LINESTRING (-71.0567402 42.3620172, -71.0569477 42.3618989, -71.0573218 42.3616868)</data>
+</edge>
+<edge source="61436554" target="61436523" id="0">
+  <data key="d8">8638991</data>
+  <data key="d14">False</data>
+  <data key="d9">3</data>
+  <data key="d10">Hanover Street</data>
+  <data key="d11">residential</data>
+  <data key="d12">25 mph</data>
+  <data key="d13">19.5</data>
+  <data key="d15">True</data>
+  <data key="d16">24.787</data>
+  <data key="d17">LINESTRING (-71.0567402 42.3620172, -71.0566321 42.3620788, -71.0565834 42.3621066, -71.0565019 42.3621539)</data>
+</edge>
+<edge source="61436554" target="61339916" id="0">
+  <data key="d8">8651226</data>
+  <data key="d14">True</data>
+  <data key="d9">1</data>
+  <data key="d10">Blackstone Street</data>
+  <data key="d11">living_street</data>
+  <data key="d12">25 mph</data>
+  <data key="d13">23.8</data>
+  <data key="d15">False</data>
+  <data key="d16">142.39100000000002</data>
+  <data key="d17">LINESTRING (-71.0567402 42.3620172, -71.056679 42.361961, -71.0561715 42.3615029, -71.05609 42.3614382, -71.0560031 42.3613782, -71.0558241 42.3612783, -71.0556371 42.3611774, -71.0555242 42.3611165)</data>
+</edge>
+<edge source="61436571" target="61436523" id="0">
+  <data key="d8">426484913</data>
+  <data key="d14">False</data>
+  <data key="d9">4</data>
+  <data key="d10">Hanover Street</data>
+  <data key="d11">residential</data>
+  <data key="d12">25 mph</data>
+  <data key="d13">19.5</data>
+  <data key="d15">False</data>
+  <data key="d16">71.295</data>
+  <data key="d17">LINESTRING (-71.0558143 42.362545, -71.0559146 42.3624878, -71.0559603 42.3624618, -71.0563488 42.3622403, -71.0564243 42.3621973, -71.0565019 42.3621539)</data>
+</edge>
+<edge source="61436571" target="5213494631" id="0">
+  <data key="d8">972626709</data>
+  <data key="d14">True</data>
+  <data key="d9">3</data>
+  <data key="d10">Cross Street</data>
+  <data key="d11">primary</data>
+  <data key="d12">25 mph</data>
+  <data key="d13">15.9</data>
+  <data key="d15">False</data>
+  <data key="d16">19.881</data>
+  <data key="d17">LINESTRING (-71.0558143 42.362545, -71.0559226 42.3626066, -71.056006 42.3626541)</data>
+</edge>
+<edge source="61463265" target="61354590" id="0">
+  <data key="d8">[138827717, 426472927]</data>
+  <data key="d14">True</data>
+  <data key="d9">3</data>
+  <data key="d10">Tremont Street</data>
+  <data key="d11">primary</data>
+  <data key="d12">25 mph</data>
+  <data key="d13">30.2</data>
+  <data key="d15">False</data>
+  <data key="d16">128.201</data>
+  <data key="d17">LINESTRING (-71.0598148 42.3590384, -71.0598223 42.358997, -71.0598345 42.3589425, -71.0598486 42.3588921, -71.0598666 42.3588365, -71.0598788 42.3588004, -71.0598938 42.3587624, -71.0599069 42.3587326, -71.0599216 42.3587043, -71.0599394 42.3586752, -71.059959 42.3586465, -71.0599881 42.3586067, -71.0600128 42.3585751, -71.0600397 42.3585416, -71.0600734 42.3584975, -71.0603244 42.3581813, -71.0603502 42.3581447, -71.0603787 42.3581019, -71.0604082 42.3580579, -71.0604271 42.3580266, -71.0604465 42.3579952)</data>
+</edge>
+<edge source="61483482" target="61483487" id="0">
+  <data key="d8">8639327</data>
+  <data key="d14">True</data>
+  <data key="d9">2</data>
+  <data key="d10">Ashburton Place</data>
+  <data key="d11">unclassified</data>
+  <data key="d12">25 mph</data>
+  <data key="d13">12.2</data>
+  <data key="d15">False</data>
+  <data key="d16">63.992999999999995</data>
+  <data key="d17">LINESTRING (-71.0616419 42.3591853, -71.0618653 42.3591641, -71.0620594 42.3591455, -71.0623184 42.3591208, -71.0624143 42.3591116)</data>
+</edge>
+<edge source="61493631" target="4257835055" id="0">
+  <data key="d8">1351234386</data>
+  <data key="d14">True</data>
+  <data key="d9">2</data>
+  <data key="d10">State Street</data>
+  <data key="d11">primary</data>
+  <data key="d12">25 mph</data>
+  <data key="d15">False</data>
+  <data key="d16">37.623999999999995</data>
+  <data key="d17">LINESTRING (-71.0554679 42.3590775, -71.0555371 42.3590652, -71.0558421 42.3590102, -71.0559131 42.3589984)</data>
+</edge>
+<edge source="61519547" target="731633442" id="0">
+  <data key="d8">[826634235, 138798811]</data>
+  <data key="d14">True</data>
+  <data key="d9">2</data>
+  <data key="d10">['Court Street', 'Cambridge Street']</data>
+  <data key="d11">primary</data>
+  <data key="d12">25 mph</data>
+  <data key="d13">['30.2', '14.6']</data>
+  <data key="d15">False</data>
+  <data key="d16">47.757999999999996</data>
+  <data key="d17">LINESTRING (-71.0589449 42.3590958, -71.0591063 42.3591452, -71.0591837 42.3591729, -71.0592779 42.3592151, -71.0593024 42.3592226, -71.0594721 42.3592749)</data>
+</edge>
+<edge source="61519549" target="61519547" id="0">
+  <data key="d8">941562893</data>
+  <data key="d14">True</data>
+  <data key="d9">2</data>
+  <data key="d10">Court Street</data>
+  <data key="d11">primary</data>
+  <data key="d12">25 mph</data>
+  <data key="d13">14.6</data>
+  <data key="d15">False</data>
+  <data key="d16">28.349</data>
+</edge>
+<edge source="61519549" target="61519547" id="1">
+  <data key="d8">8648326</data>
+  <data key="d14">True</data>
+  <data key="d9">2</data>
+  <data key="d10">Court Square</data>
+  <data key="d11">residential</data>
+  <data key="d12">25 mph</data>
+  <data key="d13">11.0</data>
+  <data key="d15">False</data>
+  <data key="d16">212.13800000000003</data>
+  <data key="d17">LINESTRING (-71.058625 42.3590003, -71.0586581 42.3589488, -71.0590194 42.3582321, -71.0593554 42.3583384, -71.0589747 42.3590387, -71.0589449 42.3590958)</data>
+</edge>
+<edge source="417625610" target="61376981" id="0">
+  <data key="d8">[944109700, 944116814, 8651340]</data>
+  <data key="d14">False</data>
+  <data key="d9">4</data>
+  <data key="d10">Congress Street</data>
+  <data key="d11">primary</data>
+  <data key="d12">25 mph</data>
+  <data key="d13">16.2</data>
+  <data key="d15">False</data>
+  <data key="d16">93.50300000000001</data>
+  <data key="d17">LINESTRING (-71.0565502 42.358061, -71.0565654 42.3581172, -71.0566718 42.3584723, -71.056754 42.3587487, -71.0567652 42.3587855, -71.0567751 42.3588142, -71.0567827 42.3588332, -71.0567915 42.3588527, -71.0568043 42.3588803)</data>
+</edge>
+<edge source="417625610" target="61422230" id="0">
+  <data key="d8">944109700</data>
+  <data key="d14">False</data>
+  <data key="d9">4</data>
+  <data key="d10">Congress Street</data>
+  <data key="d11">primary</data>
+  <data key="d12">25 mph</data>
+  <data key="d13">16.2</data>
+  <data key="d15">True</data>
+  <data key="d16">54.244</data>
+  <data key="d17">LINESTRING (-71.0565502 42.358061, -71.0564531 42.3577422, -71.0564223 42.3576396, -71.0564169 42.3576128, -71.0564128 42.3575841)</data>
+</edge>
+<edge source="731633442" target="61463265" id="0">
+  <data key="d8">747090073</data>
+  <data key="d14">True</data>
+  <data key="d9">2</data>
+  <data key="d11">primary_link</data>
+  <data key="d12">25 mph</data>
+  <data key="d15">False</data>
+  <data key="d16">43.43599999999999</data>
+  <data key="d17">LINESTRING (-71.0594721 42.3592749, -71.0594907 42.3592756, -71.0595086 42.3592755, -71.0595287 42.3592745, -71.0595503 42.3592727, -71.059574 42.3592697, -71.0595959 42.3592663, -71.0596174 42.3592612, -71.0596392 42.3592549, -71.0596594 42.3592472, -71.0596793 42.3592377, -71.0596971 42.3592267, -71.0597141 42.3592157, -71.0597317 42.3592033, -71.0597468 42.3591891, -71.0597604 42.359173, -71.0597732 42.3591545, -71.0597847 42.3591345, -71.0597936 42.3591136, -71.0598006 42.3590925, -71.0598065 42.359072, -71.0598148 42.3590384)</data>
+</edge>
+<edge source="731633442" target="1522224154" id="0">
+  <data key="d8">[426456649, 779927697, 879039477, 747090074, 1106843295]</data>
+  <data key="d14">True</data>
+  <data key="d9">['1', '2', '3']</data>
+  <data key="d10">Cambridge Street</data>
+  <data key="d11">primary</data>
+  <data key="d12">25 mph</data>
+  <data key="d13">30.2</data>
+  <data key="d15">False</data>
+  <data key="d16">248.84600000000006</data>
+  <data key="d17">LINESTRING (-71.0594721 42.3592749, -71.0595089 42.3592894, -71.0595525 42.3593079, -71.05961 42.3593382, -71.0596482 42.3593642, -71.0596757 42.3593857, -71.0596949 42.359404, -71.05972 42.3594323, -71.0597354 42.3594628, -71.0597532 42.3595175, -71.0597717 42.3595878, -71.0597767 42.3596091, -71.0597796 42.3596178, -71.0597895 42.3596453, -71.0598004 42.3596748, -71.0598126 42.3597012, -71.0598237 42.3597237, -71.0598273 42.359733, -71.059843 42.3597648, -71.0598575 42.3597976, -71.0598768 42.3598355, -71.0599002 42.3598842, -71.05993 42.3599356, -71.0599594 42.359988, -71.0599905 42.3600375, -71.0600217 42.3600805, -71.0600579 42.3601275, -71.0600948 42.360174, -71.0601348 42.3602214, -71.0601721 42.3602657, -71.0602173 42.3603123, -71.0602688 42.3603626, -71.0603137 42.3604027, -71.0603606 42.3604408, -71.0604063 42.36048, -71.0604558 42.3605247, -71.06049 42.3605557, -71.0605225 42.360581, -71.0605683 42.3606168, -71.0606102 42.3606481, -71.0606505 42.3606751, -71.060692 42.3607008, -71.0608341 42.3607843, -71.0609771 42.3608647, -71.0610489 42.3609028, -71.0610615 42.3609105, -71.061104 42.3609306, -71.0611341 42.3609456, -71.0611655 42.360961, -71.0611996 42.3609749, -71.0612496 42.3609945)</data>
+</edge>
+<edge source="1047223939" target="8741453603" id="0">
+  <data key="d8">426484925</data>
+  <data key="d14">True</data>
+  <data key="d9">2</data>
+  <data key="d10">North Street</data>
+  <data key="d11">secondary</data>
+  <data key="d12">25 mph</data>
+  <data key="d13">23.2</data>
+  <data key="d15">False</data>
+  <data key="d16">12.657</data>
+  <data key="d17">LINESTRING (-71.0572906 42.3602293, -71.0572665 42.3602257, -71.0572385 42.3602233, -71.057211 42.3602251, -71.0571826 42.360229, -71.0571395 42.360238)</data>
+</edge>
+<edge source="1047223939" target="61376981" id="0">
+  <data key="d8">[426487624, 426487613]</data>
+  <data key="d14">True</data>
+  <data key="d9">3</data>
+  <data key="d10">Congress Street</data>
+  <data key="d11">primary</data>
+  <data key="d12">25 mph</data>
+  <data key="d13">30.2</data>
+  <data key="d15">False</data>
+  <data key="d16">156.83100000000002</data>
+  <data key="d17">LINESTRING (-71.0572906 42.3602293, -71.0572627 42.3601287, -71.0572227 42.3599833, -71.0571981 42.359891, -71.0570689 42.35944, -71.056984 42.3591497, -71.0569702 42.359106, -71.0569571 42.3590656, -71.0569402 42.3590201, -71.0569328 42.359004, -71.0569234 42.3589887, -71.0569077 42.3589701, -71.0568867 42.3589503, -71.0568619 42.3589277, -71.0568524 42.3589196, -71.0568331 42.358903, -71.0568043 42.3588803)</data>
+</edge>
+<edge source="1195530084" target="61425213" id="0">
+  <data key="d8">103553906</data>
+  <data key="d14">True</data>
+  <data key="d9">1</data>
+  <data key="d10">Kilby Street</data>
+  <data key="d11">residential</data>
+  <data key="d12">25 mph</data>
+  <data key="d13">11.9</data>
+  <data key="d15">False</data>
+  <data key="d16">15.062</data>
+</edge>
+<edge source="1196431205" target="8741453309" id="0">
+  <data key="d8">289468264</data>
+  <data key="d14">False</data>
+  <data key="d9">4</data>
+  <data key="d10">North Street</data>
+  <data key="d11">secondary</data>
+  <data key="d12">25 mph</data>
+  <data key="d13">23.2</data>
+  <data key="d15">False</data>
+  <data key="d16">79.832</data>
+  <data key="d17">LINESTRING (-71.0558935 42.3607208, -71.0559475 42.3606891, -71.05598 42.36067, -71.0560624 42.3606214, -71.0561455 42.3605728, -71.056179 42.3605577, -71.0561939 42.3605509, -71.0562437 42.3605296, -71.0563049 42.3605054, -71.0563618 42.3604847, -71.0564138 42.3604671, -71.0564642 42.3604511, -71.0565125 42.360437, -71.0565662 42.3604225, -71.0566159 42.3604087, -71.0567367 42.3603767)</data>
+</edge>
+<edge source="1196431205" target="61339916" id="0">
+  <data key="d8">533466403</data>
+  <data key="d9">3</data>
+  <data key="d10">North Street</data>
+  <data key="d11">secondary</data>
+  <data key="d12">25 mph</data>
+  <data key="d13">23.2</data>
+  <data key="d14">False</data>
+  <data key="d15">True</data>
+  <data key="d16">53.60300000000001</data>
+  <data key="d17">LINESTRING (-71.0558935 42.3607208, -71.0558337 42.3607669, -71.055806 42.3607928, -71.0557689 42.3608276, -71.0556209 42.360996, -71.0555242 42.3611165)</data>
+</edge>
+<edge source="1522224154" target="61361176" id="0">
+  <data key="d8">426456763</data>
+  <data key="d9">3</data>
+  <data key="d10">New Sudbury Street</data>
+  <data key="d11">primary</data>
+  <data key="d12">25 mph</data>
+  <data key="d13">25.6</data>
+  <data key="d14">False</data>
+  <data key="d15">True</data>
+  <data key="d16">15.399</data>
+  <data key="d17">LINESTRING (-71.0612496 42.3609945, -71.0612592 42.3609779, -71.0612807 42.3609474, -71.0613044 42.3609104, -71.061328 42.3608688)</data>
+</edge>
+<edge source="1522224154" target="61430123" id="0">
+  <data key="d8">1323781936</data>
+  <data key="d14">False</data>
+  <data key="d9">4</data>
+  <data key="d10">Sudbury Street</data>
+  <data key="d11">primary</data>
+  <data key="d12">25 mph</data>
+  <data key="d13">25.6</data>
+  <data key="d15">False</data>
+  <data key="d16">36.75899999999999</data>
+  <data key="d17">LINESTRING (-71.0612496 42.3609945, -71.0612176 42.3610301, -71.061216 42.3610321, -71.0611939 42.3610566, -71.0611682 42.3610815, -71.0611405 42.3611056, -71.0611305 42.3611143, -71.0610888 42.3611479, -71.0610435 42.3611816, -71.0610005 42.3612116, -71.0609552 42.3612416)</data>
+</edge>
+<edge source="2095827214" target="61339916" id="0">
+  <data key="d8">533466405</data>
+  <data key="d14">False</data>
+  <data key="d9">3</data>
+  <data key="d10">North Street</data>
+  <data key="d11">secondary</data>
+  <data key="d12">25 mph</data>
+  <data key="d13">23.2</data>
+  <data key="d15">True</data>
+  <data key="d16">33.856</data>
+  <data key="d17">LINESTRING (-71.0553213 42.3613815, -71.0554514 42.3612124, -71.0555242 42.3611165)</data>
+</edge>
+<edge source="4257835055" target="61376981" id="0">
+  <data key="d8">[1147916780, 426487629]</data>
+  <data key="d14">True</data>
+  <data key="d9">['2', '3']</data>
+  <data key="d10">State Street</data>
+  <data key="d11">primary</data>
+  <data key="d12">25 mph</data>
+  <data key="d15">False</data>
+  <data key="d16">74.51299999999999</data>
+  <data key="d17">LINESTRING (-71.0559131 42.3589984, -71.0563215 42.3589326, -71.0564856 42.3589062, -71.0565256 42.3589004, -71.0565688 42.3588951, -71.0566084 42.3588917, -71.0566521 42.358889, -71.0568043 42.3588803)</data>
+</edge>
+<edge source="7011549600" target="61340636" id="0">
+  <data key="d8">138827726</data>
+  <data key="d14">True</data>
+  <data key="d9">1</data>
+  <data key="d10">Beacon Street</data>
+  <data key="d11">primary</data>
+  <data key="d12">25 mph</data>
+  <data key="d13">15.2</data>
+  <data key="d15">False</data>
+  <data key="d16">46.637</data>
+  <data key="d17">LINESTRING (-71.0620299 42.3581481, -71.0617331 42.3582486, -71.0616473 42.3582654, -71.0615765 42.3582734, -71.0614958 42.358275)</data>
+</edge>
+<edge source="7011549600" target="12195592929" id="0">
+  <data key="d8">749812082</data>
+  <data key="d10">Freeman Place</data>
+  <data key="d11">residential</data>
+  <data key="d12">25 mph</data>
+  <data key="d14">False</data>
+  <data key="d15">False</data>
+  <data key="d16">48.739</data>
+  <data key="d17">LINESTRING (-71.0620299 42.3581481, -71.062054 42.3582012, -71.0621718 42.3584611, -71.0622073 42.3585661)</data>
+</edge>
+<edge source="8039967673" target="61361176" id="0">
+  <data key="d8">8865420</data>
+  <data key="d9">2</data>
+  <data key="d10">Somerset Street</data>
+  <data key="d11">secondary</data>
+  <data key="d12">25 mph</data>
+  <data key="d13">11.6</data>
+  <data key="d14">False</data>
+  <data key="d15">True</data>
+  <data key="d16">113.853</data>
+  <data key="d17">LINESTRING (-71.0615183 42.3598564, -71.0614783 42.3601275, -71.0614724 42.3601662, -71.0614525 42.3602862, -71.0614335 42.3604011, -71.0613805 42.3607213, -71.0613743 42.3607513, -71.0613659 42.3607812, -71.0613574 42.3608069, -71.0613483 42.3608299, -71.0613382 42.3608502, -71.061328 42.3608688)</data>
+</edge>
+<edge source="8039967673" target="61483482" id="0">
+  <data key="d8">863038355</data>
+  <data key="d14">True</data>
+  <data key="d9">2</data>
+  <data key="d10">Somerset Street</data>
+  <data key="d11">secondary</data>
+  <data key="d12">25 mph</data>
+  <data key="d13">11.6</data>
+  <data key="d15">False</data>
+  <data key="d16">75.54999999999998</data>
+  <data key="d17">LINESTRING (-71.0615183 42.3598564, -71.061593 42.3593501, -71.0616022 42.359288, -71.0616177 42.3592237, -71.0616419 42.3591853)</data>
+</edge>
+<edge source="8741453309" target="61363376" id="0">
+  <data key="d8">[8647941, 63106623]</data>
+  <data key="d14">True</data>
+  <data key="d9">2</data>
+  <data key="d10">Union Street</data>
+  <data key="d11">residential</data>
+  <data key="d12">25 mph</data>
+  <data key="d13">14.6</data>
+  <data key="d15">False</data>
+  <data key="d16">154.15699999999998</data>
+  <data key="d17">LINESTRING (-71.0567367 42.3603767, -71.0567843 42.3604766, -71.0568863 42.360703, -71.0568945 42.3607242, -71.0569016 42.3607467, -71.0569073 42.3607711, -71.0569103 42.3607956, -71.0569156 42.3608475, -71.0569185 42.3608745, -71.0569219 42.3608983, -71.0569284 42.3609254, -71.056935 42.3609491, -71.0569437 42.3609751, -71.0569615 42.3610178, -71.0569783 42.3610561, -71.0569926 42.361087, -71.0570054 42.3611118, -71.0570197 42.3611367, -71.057114 42.3613099, -71.0572755 42.3616252, -71.0572847 42.3616408, -71.0572949 42.361656, -71.0573073 42.3616729, -71.0573218 42.3616868)</data>
+</edge>
+<edge source="8741453309" target="1196431205" id="0">
+  <data key="d8">289468264</data>
+  <data key="d14">False</data>
+  <data key="d9">4</data>
+  <data key="d10">North Street</data>
+  <data key="d11">secondary</data>
+  <data key="d12">25 mph</data>
+  <data key="d13">23.2</data>
+  <data key="d15">True</data>
+  <data key="d16">79.83200000000001</data>
+  <data key="d17">LINESTRING (-71.0567367 42.3603767, -71.0566159 42.3604087, -71.0565662 42.3604225, -71.0565125 42.360437, -71.0564642 42.3604511, -71.0564138 42.3604671, -71.0563618 42.3604847, -71.0563049 42.3605054, -71.0562437 42.3605296, -71.0561939 42.3605509, -71.056179 42.3605577, -71.0561455 42.3605728, -71.0560624 42.3606214, -71.05598 42.36067, -71.0559475 42.3606891, -71.0558935 42.3607208)</data>
+</edge>
+<edge source="8741453309" target="8741453602" id="0">
+  <data key="d8">[426484920, 426484923]</data>
+  <data key="d14">True</data>
+  <data key="d9">2</data>
+  <data key="d10">North Street</data>
+  <data key="d11">secondary</data>
+  <data key="d12">25 mph</data>
+  <data key="d13">23.2</data>
+  <data key="d15">False</data>
+  <data key="d16">36.25</data>
+  <data key="d17">LINESTRING (-71.0567367 42.3603767, -71.0567621 42.3603823, -71.0567856 42.3603854, -71.0568149 42.3603869, -71.0568446 42.360387, -71.0568722 42.3603851, -71.0568963 42.3603824, -71.0569199 42.3603781, -71.057037 42.3603506, -71.0570713 42.3603415, -71.0571626 42.3603195)</data>
+</edge>
+<edge source="8741453602" target="1047223939" id="0">
+  <data key="d8">426484918</data>
+  <data key="d14">True</data>
+  <data key="d9">2</data>
+  <data key="d10">North Street</data>
+  <data key="d11">secondary</data>
+  <data key="d12">25 mph</data>
+  <data key="d13">23.2</data>
+  <data key="d15">False</data>
+  <data key="d16">14.750999999999998</data>
+  <data key="d17">LINESTRING (-71.0571626 42.3603195, -71.057185 42.3603114, -71.057207 42.3602996, -71.0572296 42.3602862, -71.0572468 42.3602725, -71.0572635 42.3602576, -71.0572778 42.3602439, -71.0572906 42.3602293)</data>
+</edge>
+<edge source="8741453602" target="61352474" id="0">
+  <data key="d8">[1154670875, 289468262]</data>
+  <data key="d14">True</data>
+  <data key="d9">['2', '3']</data>
+  <data key="d10">Congress Street</data>
+  <data key="d11">primary</data>
+  <data key="d12">25 mph</data>
+  <data key="d13">30.2</data>
+  <data key="d15">False</data>
+  <data key="d16">139.93499999999997</data>
+  <data key="d17">LINESTRING (-71.0571626 42.3603195, -71.0571744 42.3603643, -71.0573287 42.3609037, -71.0573597 42.3610099, -71.0573912 42.3611108, -71.0574308 42.361216, -71.05748 42.3613297, -71.0575074 42.3613868, -71.0575397 42.361445, -71.0575499 42.3614638, -71.0575896 42.361535)</data>
+</edge>
+<edge source="8741453603" target="8741453602" id="0">
+  <data key="d8">426487627</data>
+  <data key="d14">True</data>
+  <data key="d9">3</data>
+  <data key="d10">Congress Street</data>
+  <data key="d11">primary</data>
+  <data key="d12">25 mph</data>
+  <data key="d13">30.2</data>
+  <data key="d15">False</data>
+  <data key="d16">9.259</data>
+</edge>
+<edge source="8741453603" target="8741453309" id="0">
+  <data key="d8">426484925</data>
+  <data key="d14">True</data>
+  <data key="d9">2</data>
+  <data key="d10">North Street</data>
+  <data key="d11">secondary</data>
+  <data key="d12">25 mph</data>
+  <data key="d13">23.2</data>
+  <data key="d15">False</data>
+  <data key="d16">36.976</data>
+  <data key="d17">LINESTRING (-71.0571395 42.360238, -71.0570535 42.3602588, -71.0569075 42.3602942, -71.0568797 42.3603022, -71.0568546 42.3603108, -71.0568281 42.3603225, -71.0568042 42.3603342, -71.0567722 42.3603518, -71.0567367 42.3603767)</data>
+</edge>
+<edge source="12195592929" target="7011549600" id="0">
+  <data key="d8">749812082</data>
+  <data key="d10">Freeman Place</data>
+  <data key="d11">residential</data>
+  <data key="d12">25 mph</data>
+  <data key="d14">False</data>
+  <data key="d15">True</data>
+  <data key="d16">48.739000000000004</data>
+  <data key="d17">LINESTRING (-71.0622073 42.3585661, -71.0621718 42.3584611, -71.062054 42.3582012, -71.0620299 42.3581481)</data>
+</edge>
+</graph></graphml>

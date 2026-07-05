@@ -1,0 +1,25 @@
+{
+  "backend": "native_h2h",
+  "graph_signature": "dc2d5268f59b1437b70ff3c83500aee6e19264abc41a71f698c60c4562e1a661",
+  "weight": "weight",
+  "ordering": "degree",
+  "directed": true,
+  "multigraph": true,
+  "node_count": 42,
+  "edge_count": 74,
+  "executable": "E:\\dev\\MA-FSTSP-main\\native\\h2h\\h2h_engine.exe",
+  "created_at": "2026-07-04T04:16:26.782443+00:00",
+  "native_info": {
+    "backend": "native_h2h",
+    "nodes": 42,
+    "edges": 74,
+    "directed": true,
+    "ordering": "degree",
+    "build_seconds": 0.00019,
+    "label_count": 492,
+    "avg_out_label_size": 5.61904761905,
+    "avg_in_label_size": 6.09523809524,
+    "max_out_label_size": 11,
+    "max_in_label_size": 10
+  }
+}

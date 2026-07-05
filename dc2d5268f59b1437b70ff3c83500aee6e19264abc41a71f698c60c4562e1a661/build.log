@@ -1,0 +1,8 @@
+COMMAND: E:\dev\MA-FSTSP-main\native\h2h\h2h_engine.exe build --graph E:\dev\MA-FSTSP-main\results\native_h2h_index\dc2d5268f59b1437b70ff3c83500aee6e19264abc41a71f698c60c4562e1a661\edges.tsv --index E:\dev\MA-FSTSP-main\results\native_h2h_index\dc2d5268f59b1437b70ff3c83500aee6e19264abc41a71f698c60c4562e1a661\index.bin --nodes 42 --ordering degree --directed
+
+STDOUT:
+{"backend":"native_h2h","nodes":42,"edges":74,"directed":true,"ordering":"degree","build_seconds":0.00019,"label_count":492,"avg_out_label_size":5.61904761905,"avg_in_label_size":6.09523809524,"max_out_label_size":11,"max_in_label_size":10}
+
+
+STDERR:
+宸茶皟鐢╤2h_engine
